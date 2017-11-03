@@ -8,6 +8,6 @@ The reason is the speed - when you ask the sensor, you get the temperature (and 
 ## Arduino scheme
 ### 1) dht11 
 
-
+![Arduino: temperature sensor DHT11](https://github.com/mkrcek/home/blob/master/wiki_img/arduino-dht11.png)
 
 ### 2) 1wire - dallas
