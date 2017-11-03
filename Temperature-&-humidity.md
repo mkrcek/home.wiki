@@ -8,7 +8,7 @@ The reason is the speed - when you ask the sensor, you get the temperature (and 
 ## Arduino scheme
 ### 1) dht11 
 
-You need to power +5V, other-way it is not working.
+You need to power DHT +5V : 3.3V is not enough and it is not working!
 
 ![Arduino: temperature sensor DHT11](https://github.com/mkrcek/home/blob/master/wiki_img/arduino-dht11.png)
 
