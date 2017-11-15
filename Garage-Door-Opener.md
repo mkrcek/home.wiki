@@ -3,7 +3,7 @@
 * I want to say "Hey Siri - Open the Garage"  
 * Configure and control the Garage Door over HTTP GET and POST
 
-[DEMO video](https://photos.app.goo.gl/QJVYAV7qtYMCkcQ82 )
+Do you want to see [DEMO video](https://photos.app.goo.gl/QJVYAV7qtYMCkcQ82 ) ?
 
 How does it work?
 -
