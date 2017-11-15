@@ -1,5 +1,6 @@
 # User story: 
 * As a car driver, I want to use iPhone to open and close my Garage Door 
+* I want to say "Hey Siri - Open the Garage"  
 * Configure and control the Garage Door over HTTP GET and POST
 
 How does it work?
@@ -140,3 +141,6 @@ Add an accessory
 * Open the Home app and tap Add Accessory or tap (+)
 * Tap on "Don't have a Code or Can't scan?"
 * And add code (from your program) e.g. 32344322
+
+And it is done. 
+You can use the HomeKit Application or just say "Hey Siri - Open the Garage" 
