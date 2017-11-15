@@ -2,21 +2,28 @@
 * I want to use iPhone to open and close my Garage Door 
 * Configure and control the Garage Door over HTTP GET and POST
 
-Ingredients:##
-* iPhone with HomeKit
-* Device: Arduino + Relay + Ultrasonic Sensor(HYSRF05) + SW (garage-door-opener.ino)
-* Server: HW (RPi, PC with win, mac, linux, Synology ...) + SW in GoLang (garage-door-opener.go)
-* Garage with Door & Engine :-)
-
-**Garage Door**
+How does it works
+-
 
 I was thinking how to measure the distance the best way. So, this is my result: measure distance on the top-rail.
 
-1) Arduino with Ultrasonic Sensor on the Garage engine. The direction is toward to the Door - so, it is not move.
-2) Put/Attache a little "paper board" on the Door Holder on the rail. When Door is opened, Paper board is close to Arduino (miximun distance), when the door is closed, Paper board is on the other side (maximum distance). 
+1. Arduino with Ultrasonic Sensor on the Garage engine. The direction is toward to the Door - so, it is not move.
+2. Put/Attache a little "paper board" on the Door Holder on the rail. When Door is opened, Paper board is close to Arduino (miximun distance), when the door is closed, Paper board is on the other side (maximum distance). 
 
-**Arduino**
+Ingredients:
+- 
+* iPhone: with HomeKit
+* Device: Arduino + Relay + Ultrasonic Sensor(HYSRF05) + SW (garage-door-opener.ino)
+* Server: HW (RPi, PC with win, mac, linux, Synology ...) + SW in GoLang (garage-door-opener.go)
+* Garage: with Door & Engine :-) (i have FAAC)
 
+
+***
+
+# Device 
+
+Arduino
+-
 1) Arduino: WiFi D1 R2 ESP 8266
 2) Relay: to switch (press) the Garage Door engine
 
@@ -84,3 +91,9 @@ Very fast, accurate measurement +/- 1cm on 4meters, narrow beam
 ### HYSRF05 
 
 ![Arduino: ultrasonic](https://github.com/mkrcek/home/blob/master/wiki_img/arduino-ultrasonic.png)
+
+***
+
+***
+
+***
