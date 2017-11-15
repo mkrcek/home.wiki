@@ -56,6 +56,10 @@ Now you need to connect Relay + Garage Engine. In my case FAAC D600.
 ![Engine door](https://github.com/mkrcek/home/blob/master/wiki_img/garage-engine-door.png)
 ![Engine Schema](https://github.com/mkrcek/home/blob/master/wiki_img/garage-engine.png)
 
+and connectors
+
+![Engine connectors](https://github.com/mkrcek/home/blob/master/wiki_img/garage-connectors.jpg)
+
 ![Garage Board](https://github.com/mkrcek/home/blob/master/wiki_img/garage-img-door.jpg)
 ![Garage ultrasonic](https://github.com/mkrcek/home/blob/master/wiki_img/garage-img-engine.jpg)
 
