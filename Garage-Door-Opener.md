@@ -27,11 +27,18 @@ Ingredients:
 2. Relay: to switch (press) the Garage Door engine
 3. Ultrasonic Sensor (HYSRF05)
 
+
+0)Device scheme:
+- 
+* PIN[5] - Relay
+* PIN[6] - Ultrasonic echo
+* PIN[7] - Ultrasonic trigger
+
 1)Device setup:
 - 
 You get the configuration when you call HTTP GET of your Arduino, e.g. 
         
-          http://192.168.100.22/door/config
+          GET http://192.168.100.22/door/config
 
 and you receive JSON: 
 
@@ -45,7 +52,11 @@ and you receive JSON:
 
 * Close the garage traditional way (max Length from ultrasonic sensor)
 * send to Arduino HTTP POST , e.g. 
-        http://192.168.100.22/door/config 
+
+      
+     POST http://192.168.100.22/door/config
+ 
+
 with message 
 
       {"setDoorMax":true, "setDoorMin":false}
