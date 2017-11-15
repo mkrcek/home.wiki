@@ -50,7 +50,7 @@ and you receive JSON:
 
 **1a) Change DoorMaxCm**
 
-* SW measure the distance automaticaly. Just to do following steps:
+* SW measures the distance automatically. Just to do following steps:
 * Close the garage traditional way (max Length from ultrasonic sensor)
 * send to Arduino HTTP POST , e.g. 
 
@@ -108,27 +108,35 @@ with message :
 
 ***
 
-# GO-server
+# Server
+
+Ingredients:
+-
+
+1. HW: Personally I use Raspberry Pi zero, but you can use any platform for GO (Go lang) e.g. Microsoft Windows, Apple Mac OS X, Linux... Synology...  you can use Docker  WiFi D1 R2 ESP 8266
+2. SW: written in Go (GoLang): garage-door-opener.go
+
+SW configuration
+-
+
+* First, you need to know the IP address of your Arduino Garage Device. You can see it in Arduino Serial Monitor - when you compile your Arduino file. For example
 
 
+        http://192.168.100.22
 
 
+* Then you run Go program with command-line argument, like
 
+        go run garage-door-opener.go -ip=http://192.168.100.22
 
-# How to measure: Garage door (open size)
-
-
-In my project I use Ultrasonic sensor HYSRF05. 
-
-Very fast, accurate measurement +/- 1cm on 4meters, narrow beam 
-
-## Arduino scheme
-### HYSRF05 
-
-![Arduino: ultrasonic](https://github.com/mkrcek/home/blob/master/wiki_img/arduino-ultrasonic.png)
+* And it is done!
 
 ***
 
-***
+# iPhone with HomeKit
 
-***
+Add an accessory
+--
+* Open the Home app and tap Add Accessory or tap (+)
+* Tap on "Don't have a Code or Can't scan?"
+* And add code (from your program) e.g. 32344322
