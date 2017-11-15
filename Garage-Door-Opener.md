@@ -3,20 +3,28 @@
 * I want to say "Hey Siri - Open the Garage"  
 * Configure and control the Garage Door over HTTP GET and POST
 
+[DEMO video](https://photos.app.goo.gl/QJVYAV7qtYMCkcQ82 )
+
 How does it work?
 -
 
 I was thinking how to measure the distance the best way. So, this is my result: measure distance on the top-rail.
 
-1. Arduino with an Ultrasonic Sensor on the Garage engine. The direction is toward to the Door - so, it is not moving.
-2. Put/Attache a little "paperboard" on the Door side /on the rail. When Door is opened, Paperboard is near to Arduino (minimum distance), when the door is closed, Paperboard is on the other side (maximum distance). 
+![How Arduino Garage works](https://github.com/mkrcek/home/blob/master/wiki_img/garage-draw.jpg)
+
+1. Arduino with an Ultrasonic Sensor on the Garage engine (Plastic housing for D600 operator). The direction is toward to the Door - so, it is not moving.
+2. Put/Attache a little "paperboard" on the Door side /on the rail (Drive carriage). When Door is opened, Paperboard is near to Arduino (minimum distance), when the door is closed, Paperboard is on the other side (maximum distance). 
+
+![Garage Ultrasonic Board on Rail](https://github.com/mkrcek/home/blob/master/wiki_img/garage-rail.jpg)
+
 
 Ingredients:
 - 
 * iPhone: with HomeKit
 * Device: Arduino + Relay + Ultrasonic Sensor(HYSRF05) + SW ([garage-door-opener.ino](https://github.com/mkrcek/home/tree/master/arduino/garage-door-opener))
 * Server: HW (RPi, PC with win, mac, linux, Synology ...) + SW in GoLang ([garage-door-opener.go](https://github.com/mkrcek/home/tree/master/go-lang/garage-door-opener))
-* Garage: with Door & Engine :-) (i have FAAC)
+* Garage: with Door & Engine :-) (I have FAAC D600)
+
 
 
 ***
@@ -29,11 +37,31 @@ Ingredients:
 3. Ultrasonic Sensor (HYSRF05)
 
 
-0)Device scheme:
+0)Device scheme & HW configuration:
 - 
+**ARDUINO pins**
+
 * PIN[5] - Relay
 * PIN[6] - Ultrasonic echo
 * PIN[7] - Ultrasonic trigger
+
+**HW: Connect garage Engine to Arduino **
+
+Now you need to connect Relay + Garage Engine. In my case FAAC D600.
+* Just remove the rear door 
+* And connect to relay 
+1. cable from (OPEN A) Command device with N.O. contact 
+2. cable from (-) Negative for OPEN A and STOP devices 
+
+![Engine door](https://github.com/mkrcek/home/blob/master/wiki_img/garage-engine-door.png)
+![Engine Schema](https://github.com/mkrcek/home/blob/master/wiki_img/garage-engine.png)
+
+![Garage Board](https://github.com/mkrcek/home/blob/master/wiki_img/garage-img-door.jpg)
+![Garage ultrasonic](https://github.com/mkrcek/home/blob/master/wiki_img/garage-img-engine.jpg)
+
+
+[Installation Manual FAAC D600](http://www.faac.se/fileadmin/templates/fileserver/manualer/Garageportar/D600/Bruksanvisning_D600_Eng.pdf)
+
 
 1)Device setup:
 - 
