@@ -4,6 +4,7 @@
 * Configure and control the Garage Door over HTTP GET and POST
 
 Do you want to see [DEMO video](https://photos.app.goo.gl/QJVYAV7qtYMCkcQ82 ) ?
+Haha - it is the first. I need to record new one :-)
 
 How does it work?
 -
