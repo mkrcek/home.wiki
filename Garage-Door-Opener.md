@@ -1,5 +1,5 @@
-# Use case: 
-* I want to use iPhone to open and close my Garage Door 
+# User story: 
+* As a car driver, I want to use iPhone to open and close my Garage Door 
 * Configure and control the Garage Door over HTTP GET and POST
 
 How does it work?
@@ -29,9 +29,13 @@ Ingredients:
 
 1)Device setup:
 - 
-You get the configuration when you call HTTP GET of your Arduino, e.g. 192.168.100.22/door/config
+You get the configuration when you call HTTP GET of your Arduino, e.g. 
+        
+          http://192.168.100.22/door/config
+
 and you receive JSON: 
-{"DoorMaxCm":100,"DoorMinCm":10,"setDoorDelay":1000}
+
+         {"DoorMaxCm":100,"DoorMinCm":10,"setDoorDelay":1000}
 
 * DoorMaxCm: is the maximum distance of your garage door, when it is close
 * DoorMinCm: is the minimum distance of your garage door, when it is close
@@ -40,7 +44,11 @@ and you receive JSON:
 **1a) DoorMaxCm**
 
 * Close the garage traditional way (max Length from ultrasonic sensor)
-* send to Arduino HTTP POST , e.g. 192.168.100.22/door/config with message {"setDoorMax":true, "setDoorMin":false}
+* send to Arduino HTTP POST , e.g. 
+        http://192.168.100.22/door/config 
+with message 
+
+      {"setDoorMax":true, "setDoorMin":false}
 
 **1b) DoorMinCm**
 
