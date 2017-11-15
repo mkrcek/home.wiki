@@ -13,8 +13,8 @@ I was thinking how to measure the distance the best way. So, this is my result: 
 Ingredients:
 - 
 * iPhone: with HomeKit
-* Device: Arduino + Relay + Ultrasonic Sensor(HYSRF05) + SW (garage-door-opener.ino)
-* Server: HW (RPi, PC with win, mac, linux, Synology ...) + SW in GoLang (garage-door-opener.go)
+* Device: Arduino + Relay + Ultrasonic Sensor(HYSRF05) + SW ([garage-door-opener.ino](https://github.com/mkrcek/home/tree/master/arduino/garage-door-opener))
+* Server: HW (RPi, PC with win, mac, linux, Synology ...) + SW in GoLang ([garage-door-opener.go](https://github.com/mkrcek/home/tree/master/go-lang/garage-door-opener))
 * Garage: with Door & Engine :-) (i have FAAC)
 
 
@@ -114,7 +114,7 @@ Ingredients:
 -
 
 1. HW: Personally I use Raspberry Pi zero, but you can use any platform for GO (Go lang) e.g. Microsoft Windows, Apple Mac OS X, Linux... Synology...  you can use Docker  WiFi D1 R2 ESP 8266
-2. SW: written in Go (GoLang): garage-door-opener.go
+2. SW: written in Go (GoLang): [garage-door-opener.go](https://github.com/mkrcek/home/tree/master/go-lang/garage-door-opener)
 
 SW configuration
 -
