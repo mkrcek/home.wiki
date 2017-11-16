@@ -188,6 +188,22 @@ where:
 
 And it is done!
 
+SW cross platforms
+-
+
+MacOS
+* ab5067dc6d3807bbd8a3321492fe64adb42f0613  garage-door-opener
+
+Raspberian : Raspberry Pi Zero W
+* 6f35c5f89b138b7399534e9f12f45ed283503c04  garage-door-opener-rpi
+
+Windows: (sometime cannot pair)
+
+* 986887f73169a272379b46598e32a9075d2a6618  garage-door-opener.exe
+* 3074cbf0decccd880ae1a12c413076533f998232  garage-door-opener-386.exe
+
+
+
 ***
 
 # iPhone with HomeKit
