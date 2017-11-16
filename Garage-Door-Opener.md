@@ -163,6 +163,15 @@ SW configuration
 
         go run garage-door-opener.go -ip=http://192.168.100.22
 
+Now, you can see similar results on your screen: 
+
+
+         Arduino IP adress is : http://192.168.100.22
+         HomeKit pairing Code (pin) is : 32344322
+         HomeKit Port is : 12345
+         HomeKit Path is : ./db3
+         INFO 2017/11/16 22:54:01 Accessory IP is 192.168.0.18
+
 
 * If you run more then 1 HomeKit server (bridge), you need to change some more parameters
 
@@ -187,7 +196,7 @@ Add an accessory
 --
 * Open the Home app and tap Add Accessory or tap (+)
 * Tap on "Don't have a Code or Can't scan?"
-* And add code (from your program) e.g. 32344322
+* And add code (HomeKit pairing Code (pin) ) 32344322 (default value of this program)
 
 And it is done. 
 You can use the HomeKit Application or just say "Hey Siri - Open the Garage" 
