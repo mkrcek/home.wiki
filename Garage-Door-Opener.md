@@ -169,12 +169,15 @@ SW configuration
          go run garage-door-opener.go -ip http://192.168.100.22 -pin 92344322 -port 12344 -path ./kitfolder
 
 
-where
-* -pin: unique pairing code /PIN/ for this server (bridge)
-* -port: unique port, where server runs
-* -path: folder for storing HomeKit configuration & temp files
+where:
 
-* And it is done!
+-pin: unique pairing code /PIN/ for this server (bridge)
+
+-port: unique port, where server runs
+
+-path: folder for storing HomeKit configuration & temp files
+
+And it is done!
 
 ***
 
