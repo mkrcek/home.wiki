@@ -176,7 +176,7 @@ Now, you can see similar results on your screen:
 
 * If you run more then 1 HomeKit server (bridge), you need to change some more parameters
 
-         go run garage-door-opener.go -ip http://192.168.100.22 -pin 92344322 -port 12344 -path=./kitfolder -serverport=.9091
+         go run garage-door-opener.go -ip=http://192.168.100.22 -pin=92344322 -port=12344 -path=./kitfolder -serverport=.9091
 
 
 where:
