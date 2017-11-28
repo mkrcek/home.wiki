@@ -169,13 +169,14 @@ Now, you can see similar results on your screen:
          Arduino IP adress is : http://192.168.100.22
          HomeKit pairing Code (pin) is : 32344322
          HomeKit Port is : 12345
-         HomeKit Path is : ./db3
+         HomeKit Path is : ./dbgarage
+         HomeKit Server Port is : :9090
          INFO 2017/11/16 22:54:01 Accessory IP is 192.168.0.18
 
 
 * If you run more then 1 HomeKit server (bridge), you need to change some more parameters
 
-         go run garage-door-opener.go -ip http://192.168.100.22 -pin 92344322 -port 12344 -path ./kitfolder
+         go run garage-door-opener.go -ip http://192.168.100.22 -pin 92344322 -port 12344 -path=./kitfolder -serverport=.9091
 
 
 where:
@@ -185,6 +186,8 @@ where:
 -port: unique port, where server runs
 
 -path: folder for storing HomeKit configuration & temp files
+
+-serverport: new HomeKitServer Port
 
 And it is done!
 
