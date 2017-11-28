@@ -193,20 +193,19 @@ SW cross platforms
 All platforms, already compiled, you can find in main code-directory
 [files](https://github.com/mkrcek/home/tree/master/go-lang/garage-door-opener)
 
+Update: 2017-11-28
 MacOS
-* ab5067dc6d3807bbd8a3321492fe64adb42f0613  garage-door-opener
+* 78cefc0699cbbde9bcccd62533656300d8911d0e  garage-door-opener
 [MacOS](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener)
 
-Raspberian : Raspberry Pi Zero W
-* 6f35c5f89b138b7399534e9f12f45ed283503c04  garage-door-opener-rpi
+Raspberian : Raspberry Pi 2 Model B
+* 4a5bc64a1ac86e3275bd2ddde166f113d4fc7b3b  garage-door-opener-rpi
 [RPi](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener-rpi)
 
-Windows: (sometime cannot pair)
+Windows AMD64: (sometime cannot pair)
 
-* 986887f73169a272379b46598e32a9075d2a6618  garage-door-opener.exe
-[Windows](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener.exe)
-* 3074cbf0decccd880ae1a12c413076533f998232  garage-door-opener-386.exe
-[win-386](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener-386.exe)
+* c312e7e7fb1d6d602d2102d6203daefa344ec1d5  garage-door-opener-amd64.exe
+[Windows](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener-amd64.exe)
 
 
 
