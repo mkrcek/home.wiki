@@ -3,7 +3,8 @@
 * I want to say "Hey Siri - Open the Garage"  
 * Configure and control the Garage Door over HTTP GET and POST
 
-[DEMO video](https://photos.app.goo.gl/QJVYAV7qtYMCkcQ82 )
+Do you want to see [DEMO video](https://photos.app.goo.gl/QJVYAV7qtYMCkcQ82 ) ?
+Haha - it is the first. I need to record new one :-)
 
 How does it work?
 -
@@ -55,6 +56,10 @@ Now you need to connect Relay + Garage Engine. In my case FAAC D600.
 
 ![Engine door](https://github.com/mkrcek/home/blob/master/wiki_img/garage-engine-door.png)
 ![Engine Schema](https://github.com/mkrcek/home/blob/master/wiki_img/garage-engine.png)
+
+and connectors
+
+![Engine connectors](https://github.com/mkrcek/home/blob/master/wiki_img/garage-connectors.jpg)
 
 ![Garage Board](https://github.com/mkrcek/home/blob/master/wiki_img/garage-img-door.jpg)
 ![Garage ultrasonic](https://github.com/mkrcek/home/blob/master/wiki_img/garage-img-engine.jpg)
@@ -158,7 +163,54 @@ SW configuration
 
         go run garage-door-opener.go -ip=http://192.168.100.22
 
-* And it is done!
+Now, you can see similar results on your screen: 
+
+
+         Arduino IP adress is : http://192.168.100.22
+         HomeKit pairing Code (pin) is : 32344322
+         HomeKit Port is : 12345
+         HomeKit Path is : ./dbgarage
+         HomeKit Server Port is : :9090
+         INFO 2017/11/16 22:54:01 Accessory IP is 192.168.0.18
+
+
+* If you run more then 1 HomeKit server (bridge), you need to change some more parameters
+
+         go run garage-door-opener.go -ip=http://192.168.100.22 -pin=92344322 -port=12344 -path=./kitfolder -serverport=.9091
+
+
+where:
+
+-pin: unique pairing code /PIN/ for this server (bridge)
+
+-port: unique port, where server runs
+
+-path: folder for storing HomeKit configuration & temp files
+
+-serverport: new HomeKitServer Port
+
+And it is done!
+
+SW cross platforms
+-
+All platforms, already compiled, you can find in main code-directory
+[files](https://github.com/mkrcek/home/tree/master/go-lang/garage-door-opener)
+
+Update: 2017-11-28
+MacOS
+* 78cefc0699cbbde9bcccd62533656300d8911d0e  garage-door-opener
+[MacOS](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener)
+
+Raspberian : Raspberry Pi 2 Model B
+* 4a5bc64a1ac86e3275bd2ddde166f113d4fc7b3b  garage-door-opener-rpi
+[RPi](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener-rpi)
+
+Windows AMD64: (sometime cannot pair)
+
+* c312e7e7fb1d6d602d2102d6203daefa344ec1d5  garage-door-opener-amd64.exe
+[Windows](https://github.com/mkrcek/home/blob/master/go-lang/garage-door-opener/garage-door-opener-amd64.exe)
+
+
 
 ***
 
@@ -168,7 +220,7 @@ Add an accessory
 --
 * Open the Home app and tap Add Accessory or tap (+)
 * Tap on "Don't have a Code or Can't scan?"
-* And add code (from your program) e.g. 32344322
+* And add code (HomeKit pairing Code (pin) ) 32344322 (default value of this program)
 
 And it is done. 
 You can use the HomeKit Application or just say "Hey Siri - Open the Garage" 
