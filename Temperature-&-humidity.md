@@ -15,6 +15,7 @@ You need to power DHT +5V : 3.3V is not enough and it is not working!
 ### 2) 1wire - dallas
 
 Easy to add one or more temperature sensors.
+You need to add 4.7k resistor.
 
 ![Arduino: temperature sensor DHT11](https://github.com/mkrcek/home/blob/master/wiki_img/arduino-dallas.jpg)
 
